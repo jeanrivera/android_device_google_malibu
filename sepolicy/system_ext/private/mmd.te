@@ -1,0 +1,1 @@
+allow mmd hal_power_server:memfd_file write;
