@@ -9,4 +9,10 @@
 
     <!-- Margin on the left side of the carrier text on Keyguard -->
     <dimen name="keyguard_carrier_text_margin">70px</dimen>
+
+    <!-- Pixel 11 displays have a tall 66-72dp portrait status bar for the lower punch hole.
+         Keep the legacy XML QS shade header rows compact in portrait so privacy_container +
+         clock/carrier rows don't leave a large empty top margin or overflow into the QS panel. -->
+    <dimen name="qs_header_row_min_height">50dp</dimen>
+    <dimen name="qs_panel_padding_top">64dp</dimen>
 </resources>
