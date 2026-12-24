@@ -33,6 +33,9 @@
     -->
     <string name="config_defaultContentSuggestionsService" translatable="false">com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiContentSuggestionsService</string>
 
+    <!-- The component name for the system's default music recognition service. -->
+    <string name="config_defaultMusicRecognitionService" translatable="false">com.google.android.googlequicksearchbox/com.google.android.apps.search.soundsearch.service.SoundSearchService</string>
+
     <!-- Package name of the on-device intelligent processor for system UI
          features. Examples include the search functionality or the app
          predictor. -->
